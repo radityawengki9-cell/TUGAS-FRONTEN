@@ -3,6 +3,8 @@
     {
       "id": 1,
       "nama": "Gula Pasir",
+      "kategori": "Bahan Dapur & Pangan",
+      "deskripsi": "Pemanis kristal berbahan dasar tebu yang menjadi kebutuhan pokok rumah tangga serta bahan baku industri makanan dan minuman.",
       "kasus": "Impor",
       "harga": 13500000,
       "diperlukan": true
@@ -10,6 +12,8 @@
     {
       "id": 2,
       "nama": "Minyak Sawit",
+      "kategori": "Hasil Perkebunan & Minyak Nabati",
+      "deskripsi": "Minyak nabati hasil ekstraksi buah kelapa sawit yang diolah untuk minyak goreng, kosmetik, sabun, hingga bahan bakar biodiesel.",
       "kasus": "Ekspor",
       "harga": 14500000,
       "diperlukan": true
@@ -17,6 +21,8 @@
     {
       "id": 3,
       "nama": "Bahan Mentah Tekstil",
+      "kategori": "Bahan Baku Industri",
+      "deskripsi": "Serat alami maupun sintetis seperti kapas dan benang yang diproses menjadi kain serta produk pakaian jadi.",
       "kasus": "Impor",
       "harga": 28600000,
       "diperlukan": true
@@ -24,6 +30,8 @@
     {
       "id": 4,
       "nama": "Susu",
+      "kategori": "Produk Peternakan & Minuman",
+      "deskripsi": "Cairan bernutrisi tinggi dari ternak perah yang dikonsumsi langsung atau diolah menjadi keju, mentega, dan susu bubuk.",
       "kasus": "Impor",
       "harga": 92000000,
       "diperlukan": false
@@ -31,6 +39,8 @@
     {
       "id": 5,
       "nama": "Karet",
+      "kategori": "Hasil Perkebunan & Bahan Baku Industri",
+      "deskripsi": "Getah alami (lateks) dari pohon karet yang diolah menjadi ban kendaraan, selang industri, dan perlengkapan medis.",
       "kasus": "Ekspor",
       "harga": 42000000,
       "diperlukan": true
@@ -38,6 +48,8 @@
     {
       "id": 6,
       "nama": "Buah-Buahan",
+      "kategori": "Produk Hortikultura & Pangan Segar",
+      "deskripsi": "Hasil tanaman pangan segar kaya vitamin dan serat untuk konsumsi langsung maupun bahan baku industri jus.",
       "kasus": "Impor",
       "harga": 30000000,
       "diperlukan": false
@@ -45,6 +57,8 @@
     {
       "id": 7,
       "nama": "Sayur Mayur",
+      "kategori": "Produk Hortikultura & Bahan Dapur",
+      "deskripsi": "Komoditas pertanian berupa daun, batang, atau umbi tanaman segar yang menjadi bahan utama masakan sehari-hari.",
       "kasus": "Ekspor",
       "harga": 25000000,
       "diperlukan": true
@@ -52,6 +66,8 @@
     {
       "id": 8,
       "nama": "Beras",
+      "kategori": "Bahan Pangan Pokok",
+      "deskripsi": "Biji-bijian hasil penggilingan padi yang menjadi sumber karbohidrat dan makanan pokok utama masyarakat.",
       "kasus": "Impor",
       "harga": 9500000,
       "diperlukan": true
@@ -59,6 +75,8 @@
     {
       "id": 9,
       "nama": "Kopi",
+      "kategori": "Hasil Perkebunan & Minuman",
+      "deskripsi": "Biji tanaman kopi sangrai maupun mentah yang diolah menjadi berbagai jenis minuman berkafein dengan nilai ekspor tinggi.",
       "kasus": "Ekspor",
       "harga": 75000000,
       "diperlukan": true
@@ -66,6 +84,8 @@
     {
       "id": 10,
       "nama": "Batu Bara",
+      "kategori": "Hasil Tambang & Energi",
+      "deskripsi": "Batuan sedimen mudah terbakar yang dimanfaatkan sebagai bahan bakar utama pembangkit listrik tenaga uap dan industri berat.",
       "kasus": "Ekspor",
       "harga": 2100000,
       "diperlukan": true
@@ -73,6 +93,8 @@
     {
       "id": 11,
       "nama": "Kedelai",
+      "kategori": "Bahan Pangan & Hasil Pertanian",
+      "deskripsi": "Kacang-kacangan sumber protein nabati yang menjadi bahan baku utama pembuatan tempe, tahu, kecap, dan susu kedelai.",
       "kasus": "Impor",
       "harga": 7200000,
       "diperlukan": true
@@ -80,6 +102,8 @@
     {
       "id": 12,
       "nama": "Kakao",
+      "kategori": "Hasil Perkebunan",
+      "deskripsi": "Biji buah cokelat kering yang difermentasi dan diolah menjadi bubuk kakao, mentega cokelat, serta produk makanan manis.",
       "kasus": "Ekspor",
       "harga": 120000000,
       "diperlukan": false
@@ -87,6 +111,8 @@
     {
       "id": 13,
       "nama": "Bawang Putih",
+      "kategori": "Bumbu Dapur & Hortikultura",
+      "deskripsi": "Umbi lapis beraroma tajam yang menjadi bumbu dasar masakan sekaligus bahan campuran industri makanan olahan.",
       "kasus": "Impor",
       "harga": 22000000,
       "diperlukan": true
@@ -94,6 +120,8 @@
     {
       "id": 14,
       "nama": "Udang dan Ikan",
+      "kategori": "Hasil Perikanan & Kelautan",
+      "deskripsi": "Komoditas pangan laut dan tambak segar maupun beku yang kaya protein untuk konsumsi domestik dan pasar ekspor.",
       "kasus": "Ekspor",
       "harga": 115000000,
       "diperlukan": true
@@ -101,6 +129,8 @@
     {
       "id": 15,
       "nama": "Komponen Elektronik",
+      "kategori": "Suku Cadang & Teknologi",
+      "deskripsi": "Perangkat sirkuit, semikonduktor, dan modul kelistrikan yang digunakan untuk merakit barang elektronik dan perangkat digital.",
       "kasus": "Impor",
       "harga": 250000000,
       "diperlukan": false
@@ -108,6 +138,8 @@
     {
       "id": 16,
       "nama": "Rempah-Rempah",
+      "kategori": "Bumbu Dapur & Hasil Perkebunan",
+      "deskripsi": "Bagian tanaman aromatik seperti lada, cengkeh, dan pala yang digunakan sebagai penyedap masakan, obat herbal, serta bahan pengawet alami.",
       "kasus": "Ekspor",
       "harga": 90000000,
       "diperlukan": true
@@ -115,6 +147,8 @@
     {
       "id": 17,
       "nama": "Gandum",
+      "kategori": "Bahan Pangan & Hasil Pertanian",
+      "deskripsi": "Tanaman serealia biji-bijian yang digiling menjadi tepung terigu untuk bahan dasar pembuatan roti, mi, dan kue.",
       "kasus": "Impor",
       "harga": 4200000,
       "diperlukan": true
@@ -122,6 +156,8 @@
     {
       "id": 18,
       "nama": "Alas Kaki",
+      "kategori": "Barang Manufaktur & Sandang",
+      "deskripsi": "Produk jadi berupa sepatu, sandal, dan bot berbahan kulit, karet, atau sintetis untuk kebutuhan sehari-hari maupun olahraga.",
       "kasus": "Ekspor",
       "harga": 180000000,
       "diperlukan": false
@@ -129,6 +165,8 @@
     {
       "id": 19,
       "nama": "Pupuk",
+      "kategori": "Sarana Produksi Pertanian",
+      "deskripsi": "Material penyubur tanah mengandung unsur hara makro dan mikro untuk meningkatkan pertumbuhan serta hasil panen tanaman.",
       "kasus": "Impor",
       "harga": 5500000,
       "diperlukan": true
@@ -136,6 +174,8 @@
     {
       "id": 20,
       "nama": "Bijih Nikel",
+      "kategori": "Hasil Tambang & Mineral",
+      "deskripsi": "Mineral logam mentah yang dimurnikan untuk bahan baku pembuatan baja tahan karat dan baterai kendaraan listrik.",
       "kasus": "Ekspor",
       "harga": 850000,
       "diperlukan": true
